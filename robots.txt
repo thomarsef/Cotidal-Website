@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cotidal.co.uk/sitemap.xml
